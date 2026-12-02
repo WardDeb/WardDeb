@@ -11,7 +11,7 @@ If you want to get in touch:
 ### :pager: Recent work
 
 <!--START_SECTION:raa-->
-1. 🫸 pushed commit(s) to, 🪢 PR'ed to, 🐞 made/updated issue(s) in [deeptools/deepTools](https://github.com/deeptools/deepTools)
+1. 🪢 PR'ed to, 🫸 pushed commit(s) to, 🐞 made/updated issue(s) in [deeptools/deepTools](https://github.com/deeptools/deepTools)
 2. 🫸 pushed commit(s) to [vxxqv/deepTools](https://github.com/vxxqv/deepTools)
 3. 🫸 pushed commit(s) to, 🪢 PR'ed to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
 4. 🪢 PR'ed to, 🥄 forked [bioconda/bioconda-recipes](https://github.com/bioconda/bioconda-recipes)
