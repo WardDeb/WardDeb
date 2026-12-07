@@ -12,10 +12,10 @@ If you want to get in touch:
 
 <!--START_SECTION:raa-->
 1. 🫸 pushed commit(s) to, 🪢 PR'ed to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
-2. 🪢 PR'ed to, 🫸 pushed commit(s) to, 🐞 made/updated issue(s) in [deeptools/deepTools](https://github.com/deeptools/deepTools)
-3. 🫸 pushed commit(s) to [vxxqv/deepTools](https://github.com/vxxqv/deepTools)
-4. 🪢 PR'ed to, 🥄 forked [bioconda/bioconda-recipes](https://github.com/bioconda/bioconda-recipes)
-5. 🫸 pushed commit(s) to [MisterSheikh/deepTools](https://github.com/MisterSheikh/deepTools)
+2. 🫸 pushed commit(s) to [WardDeb/aos_example](https://github.com/WardDeb/aos_example)
+3. 🪢 PR'ed to, 🫸 pushed commit(s) to, 🐞 made/updated issue(s) in [deeptools/deepTools](https://github.com/deeptools/deepTools)
+4. 🫸 pushed commit(s) to [vxxqv/deepTools](https://github.com/vxxqv/deepTools)
+5. 🪢 PR'ed to [bioconda/bioconda-recipes](https://github.com/bioconda/bioconda-recipes)
 <!--END_SECTION:raa-->
 
 (created with [readme_and_act](https://github.com/marketplace/actions/readme_and_act))
