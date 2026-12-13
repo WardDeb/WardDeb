@@ -11,11 +11,11 @@ If you want to get in touch:
 ### :pager: Recent work
 
 <!--START_SECTION:raa-->
-1. 🫸 pushed commit(s) to, 🐞 made/updated issue(s) in, 🪢 PR'ed to [deeptools/deepTools](https://github.com/deeptools/deepTools)
-2. 🫸 pushed commit(s) to [rpinho/deepTools](https://github.com/rpinho/deepTools)
-3. 🫸 pushed commit(s) to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
-4. 🫸 pushed commit(s) to [WardDeb/aos_example](https://github.com/WardDeb/aos_example)
-5. 🫸 pushed commit(s) to [vxxqv/deepTools](https://github.com/vxxqv/deepTools)
+1. 🫸 pushed commit(s) to [pavanvidem/deepTools](https://github.com/pavanvidem/deepTools)
+2. 🫸 pushed commit(s) to [deeptools/deepTools](https://github.com/deeptools/deepTools)
+3. 🫸 pushed commit(s) to [rpinho/deepTools](https://github.com/rpinho/deepTools)
+4. 🫸 pushed commit(s) to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
+5. 🫸 pushed commit(s) to [WardDeb/aos_example](https://github.com/WardDeb/aos_example)
 <!--END_SECTION:raa-->
 
 (created with [readme_and_act](https://github.com/marketplace/actions/readme_and_act))
