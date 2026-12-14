@@ -12,10 +12,10 @@ If you want to get in touch:
 
 <!--START_SECTION:raa-->
 1. 🫸 pushed commit(s) to [pavanvidem/deepTools](https://github.com/pavanvidem/deepTools)
-2. 🫸 pushed commit(s) to [deeptools/deepTools](https://github.com/deeptools/deepTools)
-3. 🫸 pushed commit(s) to [rpinho/deepTools](https://github.com/rpinho/deepTools)
-4. 🫸 pushed commit(s) to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
-5. 🫸 pushed commit(s) to [WardDeb/aos_example](https://github.com/WardDeb/aos_example)
+2. 🫸 pushed commit(s) to [bentyeh/deepTools](https://github.com/bentyeh/deepTools)
+3. 🫸 pushed commit(s) to [deeptools/deepTools](https://github.com/deeptools/deepTools)
+4. 🫸 pushed commit(s) to [rpinho/deepTools](https://github.com/rpinho/deepTools)
+5. 🫸 pushed commit(s) to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
 <!--END_SECTION:raa-->
 
 (created with [readme_and_act](https://github.com/marketplace/actions/readme_and_act))
