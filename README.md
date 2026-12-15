@@ -11,9 +11,9 @@ If you want to get in touch:
 ### :pager: Recent work
 
 <!--START_SECTION:raa-->
-1. 🫸 pushed commit(s) to [pavanvidem/deepTools](https://github.com/pavanvidem/deepTools)
-2. 🫸 pushed commit(s) to [bentyeh/deepTools](https://github.com/bentyeh/deepTools)
-3. 🫸 pushed commit(s) to [deeptools/deepTools](https://github.com/deeptools/deepTools)
+1. 🫸 pushed commit(s) to [deeptools/deepTools](https://github.com/deeptools/deepTools)
+2. 🫸 pushed commit(s) to [pavanvidem/deepTools](https://github.com/pavanvidem/deepTools)
+3. 🫸 pushed commit(s) to [bentyeh/deepTools](https://github.com/bentyeh/deepTools)
 4. 🫸 pushed commit(s) to [rpinho/deepTools](https://github.com/rpinho/deepTools)
 5. 🫸 pushed commit(s) to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
 <!--END_SECTION:raa-->
