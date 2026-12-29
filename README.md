@@ -11,10 +11,10 @@ If you want to get in touch:
 ### :pager: Recent work
 
 <!--START_SECTION:raa-->
-1. 🫸 pushed commit(s) to, 🪢 PR'ed to [deeptools/deepTools](https://github.com/deeptools/deepTools)
-2. 🫸 pushed commit(s) to [dylanpulver/deepTools](https://github.com/dylanpulver/deepTools)
-3. 🫸 pushed commit(s) to [JOEL-JOSEPH-KB/deepTools](https://github.com/JOEL-JOSEPH-KB/deepTools)
-4. 🫸 pushed commit(s) to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
+1. 🪢 PR'ed to, 🫸 pushed commit(s) to [deeptools/deepTools](https://github.com/deeptools/deepTools)
+2. 🪢 PR'ed to, 🫸 pushed commit(s) to [maxplanck-ie/ATACofthesnake](https://github.com/maxplanck-ie/ATACofthesnake)
+3. 🫸 pushed commit(s) to [dylanpulver/deepTools](https://github.com/dylanpulver/deepTools)
+4. 🫸 pushed commit(s) to [JOEL-JOSEPH-KB/deepTools](https://github.com/JOEL-JOSEPH-KB/deepTools)
 5. 🫸 pushed commit(s) to [vxxqv/deepTools](https://github.com/vxxqv/deepTools)
 <!--END_SECTION:raa-->
 
